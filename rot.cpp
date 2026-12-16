@@ -8,19 +8,19 @@ int main() {
     int left = 0;
     int right = n - 1;
 
-    while (left < right {
+    while (left < right) {
         int tmp = arr[left];
         arr[left] = arr[right];
         arr[right] = tmp;
         left++;
-        right-;
+        right--;
     }
 
     // output
-    for (int i == 0; i < n; i++) {
-        cout << arr[i] << " ";
+    for (int i = 0; i < n; i++) {
+        std::cout << arr[i] << " ";
     }
-    cout << endl;
+    std::cout << std::endl;
 
     return 0;
 }
